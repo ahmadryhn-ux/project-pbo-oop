@@ -1,3 +1,6 @@
+import java.util.ArrayList;
+import java.util.List;
+
 public class Main {
     public static void main(String[] args) {
 
@@ -22,50 +25,65 @@ public class Main {
         // ==================== MUSCLE NASCAR ====================
         Engine engineNASCAR = new Engine("V8 NASCAR Spec", 5.8, 750);
         MuscleNASCAR nascarCar = new MuscleNASCAR("Ford", "Mustang NASCAR", 2023, engineNASCAR, 5, true);
-        Modification mod1 = new Modification("Roll Cage Professional", nascarCar, 25000000);
+        Modification nascarMod = new Modification("Roll Cage Professional", nascarCar, 25000000);
 
         // ==================== JDM DRIFT ====================
         Engine engineDrift = new Engine("2JZ-GTE Tuned", 3.0, 600);
         JDMDrift driftCar = new JDMDrift("Nissan", "Silvia S15", 2002, engineDrift, 55, "2-Way LSD");
-        Modification mod2 = new Modification("Hydraulic Handbrake", driftCar); // Menggunakan constructor overloading (harga default)
+        Modification driftMod = new Modification("Hydraulic Handbrake", driftCar); // Menggunakan constructor overloading (harga default)
 
         // ==================== EUROPEAN RALLY ====================
         Engine engineRally = new Engine("Turbo Inline-4", 1.6, 300);
         EuropeanRally rallyCar = new EuropeanRally("Skoda", "Fabia RS", 2023, engineRally, "Gravel Suspension", true);
+        Modification rallyMod = new Modification("Rally mud flaps", rallyCar);
+
+        //IMPLEMENTASI LIST
+        List<Car> carList = new ArrayList<>();
+        carList.add(jdm);
+        carList.add(muscle);
+        carList.add(european);
+        carList.add(nascarCar);
+        carList.add(driftCar);
+        carList.add(rallyCar);
+
+        List<Modification> modificationList = new ArrayList<>();
+        modificationList.add(turbo);
+        modificationList.add(supercharger);
+        modificationList.add(bodyKit);
+        modificationList.add(nascarMod);
+        modificationList.add(driftMod);
+        modificationList.add(rallyMod);
+
+        System.out.println("=========================================================================================");
+        System.out.println("|                           MENAMPILKAN INFORMASI SEMUA MOBIL                           |");
+        System.out.println("=========================================================================================");
+        for (Car mobil : carList) {
+            System.out.println("\n======================= " + mobil.getCarType() + " =======================");
+            mobil.tampilkanInfo();
+        }
 
 
-        System.out.println("==================== MENAMPILKAN INFORMASI MOBIL ====================");
-        System.out.println("========== JDM CAR ==========");
-        jdm.tampilkanInfo();
-
-        System.out.println("\n========== MUSCLE CAR ==========");
-        muscle.tampilkanInfo();
-
-        System.out.println("\n========== EUROPEAN CAR ==========");
-        european.tampilkanInfo();
+        System.out.println("\n\n=========================================================================================");
+        System.out.println("|                           MENAMPILKAN INFORMASI MODIFIKASI                            |");
+        System.out.println("=========================================================================================");
+        for (Modification modification : modificationList) {
+            System.out.println("\n======================= " + modification.getModificationName() + " =======================");
+            modification.tampilkanInfo();
+        }
 
 
-        System.out.println("\n\n==================== MENAMPILKAN INFORMASI MODIFIKASI ====================");
-        System.out.println("========== MODIFIKASI JDM ==========");
-        turbo.tampilkanInfo();
-
-        System.out.println("\n========== MODIFIKASI MUSCLE CAR ==========");
-        supercharger.tampilkanInfo();
-
-        System.out.println("\n========== MODIFIKASI EUROPEAN CAR ==========");
-        bodyKit.tampilkanInfo();
-
-
-        System.out.println("\n\n==================== INFORMASI MOBIL RACING ====================");
-        System.out.println("========== INFO MUSCLE NASCAR ==========");
+        System.out.println("\n\n=========================================================================================");
+        System.out.println("|                                INFORMASI MOBIL RACING                                 |");
+        System.out.println("=========================================================================================");
+        System.out.println("\n======================= INFO MUSCLE NASCAR =======================");
         nascarCar.displayMuscleNascarInfo();
         nascarCar.tuneForOvalTrack();
 
-        System.out.println("\n========== INFO JDM DRIFT ==========");
+        System.out.println("\n======================= INFO JDM DRIFT =======================");
         driftCar.displayJDMDriftInfo();
         driftCar.initiateDrift();
 
-        System.out.println("\n========== INFO EUROPEAN RALLY ==========");
+        System.out.println("\n======================= INFO EUROPEAN RALLY =======================");
         rallyCar.displayEuropeanRallyInfo();
         rallyCar.switchDriveMode("Tanah Berkerikil (Gravel)");
 

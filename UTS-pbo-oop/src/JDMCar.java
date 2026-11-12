@@ -11,7 +11,7 @@ public class JDMCar extends Car {
     // POLYMORPHISM: implementasi khusus untuk mobil JDM.
     @Override
     public String getCarType() {
-        return "JDM";
+        return "JDM Car";
     }
 
     @Override

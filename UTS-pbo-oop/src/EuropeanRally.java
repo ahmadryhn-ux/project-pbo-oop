@@ -9,7 +9,8 @@ public class EuropeanRally extends EuropeanCar {
     }
 
     public void switchDriveMode(String terrain) {
-        System.out.println(getBrand() + " " + getModel() + " dimodifikasi agar bisa menyesuaikan mode berkendara untuk medan " + terrain);
+        System.out.println("/* " + getBrand() + " " + getModel() + " dimodifikasi agar bisa menyesuaikan mode \n" +
+                "berkendara untuk medan " + terrain);
     }
 
     public void displayEuropeanRallyInfo() {
@@ -24,5 +25,15 @@ public class EuropeanRally extends EuropeanCar {
     @Override
     public String getCarType() {
         return "European Rally";
+    }
+
+    @Override
+    public String getSpecificInfo() {
+        return "Deskripsi:\n" +
+                "European Rally mencerminkan karakter mobil rally\n" +
+                "Eropa yang dirancang untuk menghadapi berbagai\n" +
+                "kondisi jalan. Mobil ini identik dengan sistem\n" +
+                "penggerak AWD, suspensi khusus rally, serta\n" +
+                "perlindungan body untuk medan ekstreme.";
     }
 }

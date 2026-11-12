@@ -9,7 +9,8 @@ public class JDMDrift extends JDMCar {
     }
 
     public void initiateDrift() {
-        System.out.println(getBrand() + " " + getModel() + " dirancang untuk melakukan teknik drift dengan sudut kemudi " + steeringAngle + " derajat");
+        System.out.println("/* " + getBrand() + " " + getModel() + " dirancang untuk melakukan\n" +
+                "teknik drift dengan sudut kemudi " + steeringAngle + " derajat.");
     }
 
     public void displayJDMDriftInfo() {
@@ -22,7 +23,15 @@ public class JDMDrift extends JDMCar {
     }
 
     @Override
-    public String getCarType() {
-        return "JDM Drift";
+    public String getCarType() {return "JDM Drift";}
+
+    @Override
+    public String getSpecificInfo() {
+        return "Deskripsi:\n" +
+                "JDM Drift mencerminkan budaya modifikasi mobil\n" +
+                "Jepang dengan performa tinggi dan penggerak\n" +
+                "roda belakang. Mobil ini identik dengan teknik\n" +
+                "drifting, sudut belok ekstreme, serta modifikasi\n" +
+                "mesin dan suspensi untuk mengontrol slip.";
     }
 }

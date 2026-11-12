@@ -10,7 +10,8 @@ public class MuscleNASCAR extends MuscleCar {
     }
 
     public void tuneForOvalTrack() {
-        System.out.println(getBrand() + " " + getModel() + " disetel untuk balap oval dengan level downforce: " + downforceLevel);
+        System.out.println("/* " + getBrand() + " " + getModel() + " disetel untuk balap \n" +
+                "oval dengan level downforce: " + downforceLevel);
     }
 
     // Jika ingin menampilkan info, pastikan class parent memiliki method serupa atau buat method baru tanpa @Override jika tidak ada di parent
@@ -26,5 +27,15 @@ public class MuscleNASCAR extends MuscleCar {
     @Override
     public String getCarType() {
         return "Muscle NASCAR";
+    }
+
+    @Override
+    public String getSpecificInfo() {
+        return "Deskripsi:\n" +
+                "Muscle NASCAR mencerminkan karakter mobil balap\n" +
+                "Amerika yang dirancang untuk kompetisi lintasan\n" +
+                "oval dengan kecepatan tinggi. Mobil ini identik\n" +
+                "dengan mesin bertenaga besar, body aerodinamis,\n" +
+                "serta pengaturan suspensi untuk balapan.";
     }
 }
