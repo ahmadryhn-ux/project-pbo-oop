@@ -3,16 +3,9 @@
   <component name="ChangeListManager">
     <list default="true" id="828643b0-c997-4153-8c0f-514ef204976e" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UTS-pbo-oop/src/EuropeanRally.java" beforeDir="false" afterPath="$PROJECT_DIR$/UTS-pbo-oop/src/EuropeanRally.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UTS-pbo-oop/src/JDMCar.java" beforeDir="false" afterPath="$PROJECT_DIR$/UTS-pbo-oop/src/JDMCar.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UTS-pbo-oop/src/JDMDrift.java" beforeDir="false" afterPath="$PROJECT_DIR$/UTS-pbo-oop/src/JDMDrift.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UTS-pbo-oop/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/UTS-pbo-oop/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UTS-pbo-oop/src/MuscleNASCAR.java" beforeDir="false" afterPath="$PROJECT_DIR$/UTS-pbo-oop/src/MuscleNASCAR.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/UTS-pbo-oop/EuropeanRally.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/UTS-pbo-oop/EuropeanRally.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/UTS-pbo-oop/JDMCar.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/UTS-pbo-oop/JDMCar.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/UTS-pbo-oop/JDMDrift.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/UTS-pbo-oop/JDMDrift.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/UTS-pbo-oop/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/UTS-pbo-oop/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/UTS-pbo-oop/MuscleNASCAR.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/UTS-pbo-oop/MuscleNASCAR.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UTS-pbo-oop/src/MuscleCar.java" beforeDir="false" afterPath="$PROJECT_DIR$/UTS-pbo-oop/src/MuscleCar.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/UTS-pbo-oop/Main.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,24 +31,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Kendaraan.executor": "Run",
-    "Application.Main.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/CodinganAhmad/KULIAH/PBO_smstr3/UTS-PBO",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.jshint": "",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "D:/CodinganAhmad/KULIAH/PBO_smstr3/UTS-PBO/UTS-pbo-oop/src/Main.java"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Kendaraan.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/CodinganAhmad/KULIAH/PBO_smstr3/UTS-PBO&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;D:/CodinganAhmad/KULIAH/PBO_smstr3/UTS-PBO/UTS-pbo-oop/src/Main.java&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
